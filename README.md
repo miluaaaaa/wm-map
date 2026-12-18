@@ -1,6 +1,8 @@
 # Watermark Research Map (`wm-map`)
 
-An interactive, zero-dependency, single-file literature map for exploring **1,714 research papers** across **16 subfields** of LLM watermarking, model fingerprinting, provenance tracking, and related areas.
+Updated: 2026-12 (+316 papers).
+
+An interactive, zero-dependency, single-file literature map for exploring **2,030 research papers** across **16 subfields** of LLM watermarking, model fingerprinting, provenance tracking, and related areas.
 
 - **Live Demo (Cloudflare Pages):** https://wm-map.pages.dev/
 - **Live Demo (GitHub Pages):** https://miluaaaaa.github.io/wm-map/
